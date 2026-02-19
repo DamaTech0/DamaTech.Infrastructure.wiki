@@ -1654,5 +1654,3 @@ You've completed the foundational setup! Here's what's been done:
 - Media upload to Blob Storage
 - Schedule management APIs
 - Player heartbeat endpoint
-
-**Estimated time for all tasks above:** 2-3 days
